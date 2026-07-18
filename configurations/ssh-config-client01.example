@@ -1,0 +1,24 @@
+# Copiar como: C:\Users\<USUARIO>\.ssh\config
+# Compatibilidad exclusiva para Cisco IOS 15.4 del laboratorio.
+
+Host r1-rds
+    HostName 10.25.69.1
+    User radius15
+    KexAlgorithms +diffie-hellman-group14-sha1
+    HostKeyAlgorithms +ssh-rsa
+    PubkeyAcceptedAlgorithms +ssh-rsa
+    Ciphers +aes128-cbc
+    MACs +hmac-sha1
+    PreferredAuthentications password
+    PubkeyAuthentication no
+
+Host r1-rds-level1
+    HostName 10.25.69.1
+    User radius1
+    KexAlgorithms +diffie-hellman-group14-sha1
+    HostKeyAlgorithms +ssh-rsa
+    PubkeyAcceptedAlgorithms +ssh-rsa
+    Ciphers +aes128-cbc
+    MACs +hmac-sha1
+    PreferredAuthentications password
+    PubkeyAuthentication no
